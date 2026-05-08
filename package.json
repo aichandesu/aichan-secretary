@@ -1,0 +1,21 @@
+{
+  "name": "aichan-secretary",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "わたしの好みを覚えてくれる AI 秘書（メール下書き / カレンダー要約）",
+  "bin": {
+    "secretary": "./bin/secretary.mjs"
+  },
+  "scripts": {
+    "start": "node bin/secretary.mjs",
+    "draft": "node bin/secretary.mjs --task draft-emails --input examples/inbox-sample.json",
+    "summary": "node bin/secretary.mjs --task summarize-calendar --input examples/calendar-sample.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
